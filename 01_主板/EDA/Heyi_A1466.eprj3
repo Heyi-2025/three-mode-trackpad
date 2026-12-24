@@ -1,0 +1,64 @@
+{
+  "name": "Heyi_A1466",
+  "content": "@Heyi  Heyi_A1466 USB + RF + BLE   EVT 02",
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "e80a3deea36a310b": {
+        "uuid": "e80a3deea36a310b",
+        "title": "Heyi_A1466",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "441b206caf525167": {
+        "uuid": "441b206caf525167",
+        "name": "Circuit",
+        "board": "e80a3deea36a310b",
+        "source": "",
+        "version": "1797328681841",
+        "updateTime": 1797328681841
+      }
+    },
+    "sheets": {
+      "d8c5acbcaf8edb1c": {
+        "uuid": "d8c5acbcaf8edb1c",
+        "title": "Circuit",
+        "schematic_uuid": "441b206caf525167",
+        "zIndex": 1693,
+        "source": "",
+        "version": "1797328681841",
+        "updateTime": 1797328681841
+      }
+    },
+    "pcbs": {
+      "ab7cfff4796a1d4b": {
+        "uuid": "ab7cfff4796a1d4b",
+        "title": "Heyi_A1466",
+        "board": "e80a3deea36a310b",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798042588410",
+        "updateTime": 1798042588410
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {},
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "netLabelCrossPageConnection": true,
+          "wireMultipleNet": true
+        }
+      }
+    }
+  },
+  "default_sheet": ""
+}

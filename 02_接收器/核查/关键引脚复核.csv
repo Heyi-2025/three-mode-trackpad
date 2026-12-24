@@ -1,0 +1,73 @@
+﻿用途,器件,引脚,应接网络,嘉立创回读,结果
+沁恒 V1.6 引脚表,U1,2,VCORE,VCORE,一致
+沁恒 V1.6 引脚表,U1,3,VSW,VSW,一致
+沁恒 V1.6 引脚表,U1,4,3V3,3V3,一致
+沁恒 V1.6 引脚表,U1,7,LED_R,LED_R,一致
+沁恒 V1.6 引脚表,U1,8,LED_B,LED_B,一致
+沁恒 V1.6 引脚表,U1,9,TCK,TCK,一致
+沁恒 V1.6 引脚表,U1,10,TIO,TIO,一致
+沁恒 V1.6 引脚表,U1,13,DP,DP,一致
+沁恒 V1.6 引脚表,U1,14,DM,DM,一致
+沁恒 V1.6 引脚表,U1,16,PAIR,PAIR,一致
+沁恒 V1.6 引脚表,U1,19,RST,RST,一致
+沁恒 V1.6 引脚表,U1,20,BOOT,BOOT,一致
+沁恒 V1.6 引脚表,U1,21,XO,XO,一致
+沁恒 V1.6 引脚表,U1,22,XI,XI,一致
+沁恒 V1.6 引脚表,U1,23,VINTA,VINTA,一致
+沁恒 V1.6 引脚表,U1,24,RF,RF,一致
+沁恒 V1.6 引脚表,U1,25,VCORE,VCORE,一致
+沁恒 V1.6 引脚表,U1,33,GND,GND,一致
+USB-C 正反插,J1,A1B12,GND,GND,一致
+USB-C 正反插,J1,B1A12,GND,GND,一致
+USB-C 正反插,J1,B4A9,VBUS,VBUS,一致
+USB-C 正反插,J1,A4B9,VBUS,VBUS,一致
+USB-C 正反插,J1,A6,DP,DP,一致
+USB-C 正反插,J1,B6,DP,DP,一致
+USB-C 正反插,J1,A7,DM,DM,一致
+USB-C 正反插,J1,B7,DM,DM,一致
+USB-C 正反插,J1,A5,CC1,CC1,一致
+USB-C 正反插,J1,B5,CC2,CC2,一致
+USB-C 正反插,J1,1,GND,GND,一致
+USB-C 正反插,J1,2,GND,GND,一致
+USB-C 正反插,J1,3,GND,GND,一致
+USB-C 正反插,J1,4,GND,GND,一致
+独立 5.1 kΩ 下拉,R1,1,GND,GND,一致
+独立 5.1 kΩ 下拉,R1,2,CC1,CC1,一致
+独立 5.1 kΩ 下拉,R2,1,CC2,CC2,一致
+独立 5.1 kΩ 下拉,R2,2,GND,GND,一致
+USB ESD,D1,1,DM,DM,一致
+USB ESD,D1,2,GND,GND,一致
+USB ESD,D1,3,DP,DP,一致
+USB ESD,D1,4,DP,DP,一致
+USB ESD,D1,5,VBUS,VBUS,一致
+USB ESD,D1,6,DM,DM,一致
+实测触点,TP1,1,GND,GND,一致
+实测触点,TP2,1,3V3,3V3,一致
+实测触点,TP3,1,TCK,TCK,一致
+实测触点,TP4,1,TIO,TIO,一致
+实测触点,TP5,1,RST,RST,一致
+实测触点,TP6,1,BOOT,BOOT,一致
+实测触点,TP7,1,GND,GND,一致
+实测触点,TP8,1,VBUS,VBUS,一致
+32 MHz,Y1,1,XI,XI,一致
+32 MHz,Y1,2,GND,GND,一致
+32 MHz,Y1,3,XO,XO,一致
+32 MHz,Y1,4,GND,GND,一致
+射频馈电,R21,1,ANT,ANT,一致
+射频馈电,R21,2,RF,RF,一致
+天线接地臂,R22,1,ANT,ANT,一致
+天线接地臂,R22,2,GND,GND,一致
+10 µH,L1,1,VCORE,VCORE,一致
+10 µH,L1,2,VSW,VSW,一致
+轻触开关常开两端,SW1,1,PAIR,PAIR,一致
+轻触开关常开两端,SW1,2,PAIR,PAIR,一致
+轻触开关常开两端,SW1,3,GND,GND,一致
+轻触开关常开两端,SW1,4,GND,GND,一致
+双色指示,LED1,1,LR,LR,一致
+双色指示,LED1,2,LB,LB,一致
+双色指示,LED1,3,3V3,3V3,一致
+双色指示,LED1,4,3V3,3V3,一致
+接收器稳压,U2,1,VBUS,VBUS,一致
+接收器稳压,U2,2,GND,GND,一致
+接收器稳压,U2,3,VBUS,VBUS,一致
+接收器稳压,U2,5,3V3,3V3,一致

@@ -1,0 +1,12 @@
+{
+  "method": "GTL + GBL foreground 4-connected copper at 80 samples/mm, joined at PTH drill and slot centres. Pad and via centres, endpoints and midpoints of tracks sampled. Drill voids and production tolerances not simulated.",
+  "nets": 56,
+  "isolatedNC": 37,
+  "via_count": 132,
+  "plated_drills_and_slots": 136,
+  "track_segments": 643,
+  "detected_opens": 0,
+  "detected_shorts": 0,
+  "no_paste_at_test_centres": true,
+  "no_bottom_copper_first_6mm": true
+}

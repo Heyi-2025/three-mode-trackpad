@@ -1,0 +1,64 @@
+{
+  "name": "Heyi_RX",
+  "content": "@Heyi  2.4 GHz USB-C receiver",
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "c11f93b2a18ca3df": {
+        "uuid": "c11f93b2a18ca3df",
+        "title": "Heyi_RX",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "5f31e2b954b7f3dc": {
+        "uuid": "5f31e2b954b7f3dc",
+        "name": "Circuit",
+        "board": "c11f93b2a18ca3df",
+        "source": "",
+        "version": "1797328681841",
+        "updateTime": 1797328681841
+      }
+    },
+    "sheets": {
+      "7c55359fbc43e467": {
+        "uuid": "7c55359fbc43e467",
+        "title": "Circuit",
+        "schematic_uuid": "5f31e2b954b7f3dc",
+        "zIndex": 803,
+        "source": "",
+        "version": "1797328681841",
+        "updateTime": 1797328681841
+      }
+    },
+    "pcbs": {
+      "2ff1dc03b3de8a92": {
+        "uuid": "2ff1dc03b3de8a92",
+        "title": "Heyi_RX",
+        "board": "c11f93b2a18ca3df",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798042552315",
+        "updateTime": 1798042552315
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {},
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "netLabelCrossPageConnection": true,
+          "wireMultipleNet": true
+        }
+      }
+    }
+  },
+  "default_sheet": ""
+}
