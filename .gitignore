@@ -4,3 +4,6 @@ desktop.ini
 *.tmp
 *.bak
 __pycache__/
+
+# WCH 交叉编译产物
+/firmware/build/
