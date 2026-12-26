@@ -5,3 +5,7 @@
 *.html -text
 *.md text eol=lf
 SHA256.txt text eol=lf
+
+# 保留沁恒官方版本的编码、空格与静态库字节，便于核对上游文件。
+firmware/sdk/** -text -whitespace
+firmware/sdk/**/*.a binary
