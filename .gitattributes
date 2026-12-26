@@ -1,0 +1,7 @@
+# 按 Git 中保存的字节校验试制文件，防止换行转换影响跨平台核对。
+01_主板/** -text
+02_接收器/** -text
+*.csv -text
+*.html -text
+*.md text eol=lf
+SHA256.txt text eol=lf
