@@ -9,3 +9,6 @@ SHA256.txt text eol=lf
 # 保留沁恒官方版本的编码、空格与静态库字节，便于核对上游文件。
 firmware/sdk/** -text -whitespace
 firmware/sdk/**/*.a binary
+
+# 保持 WCH objcopy 的 Intel HEX 记录和换行。
+04_烧录文件/*.hex binary
